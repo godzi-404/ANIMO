@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UI/UX Component Collection</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+  <!-- Sidebar removed per request -->
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <header class="header">
+      <div class="logo-social-wrap">
+        <h1 class="logo-left">ANIMO</h1>
+        <nav class="social-links">
+          <a href="https://www.linkedin.com/in/sahil-khan-0354a9305" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn" style="width:1.5em;height:1.5em;vertical-align:middle;" />
+          </a>
+          <a href="https://instagram.com/khan_sahil_404" target="_blank" rel="noopener" aria-label="Instagram">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram" style="width:1.5em;height:1.5em;vertical-align:middle;" />
+          </a>
+          <a href="https://github.com/godzi-404" target="_blank" rel="noopener" aria-label="GitHub">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg" alt="GitHub" style="width:1.5em;height:1.5em;vertical-align:middle;" />
+          </a>
+        </nav>
+      </div>
+      <button id="theme-toggle" class="theme-btn">🌙</button>
+      <!-- header-level alert area (visible without scrolling) -->
+      <div id="headerAlerts" class="header-alerts" aria-live="polite"></div>
+    </header>
+
+    <section class="content-area">
+      <header class="page-header">
+        <h1>UI/UX Component Collection</h1>
+        <p>A beautiful collection of modern UI components</p>
+      </header>
+
+    <!-- 1. BUTTONS SECTION -->
+    <section id="buttons" class="component-section">
+      <h2 class="section-title">Buttons</h2>
+
+      <div class="component-group">
+        <h3>1. Gradient Hover Button</h3>
+        <div class="demo-area">
+          <button class="btn-gradient-hover">Gradient Hover</button>
+        </div>
+        <p class="component-desc">A button with a smooth gradient background that shifts colors and grows/shrinks on hover.</p>
+      </div>
+
+      <div class="component-group">
+        <h3>2. Ripple Effect Button</h3>
+        <div class="demo-area">
+          <button class="btn-ripple">Ripple Effect</button>
+        </div>
+        <p class="component-desc">On click, a ripple of color expands outward from the cursor.</p>
+      </div>
+
+      <div class="component-group">
+        <h3>3. 3D Pressable Button</h3>
+        <div class="demo-area">
+          <button class="btn-3d">3D Pressable</button>
+        </div>
+        <p class="component-desc">Appears raised above the page, with shadows. Pressing it gives a physical “push down” effect.</p>
+      </div>
+
+      <div class="component-group">
+        <h3>4. Loading / Spinner Button</h3>
+        <div class="demo-area">
+          <button class="btn-loading">
+            <span class="btn-loading-text">Submit</span>
+            <span class="btn-spinner" style="display:none;"></span>
+          </button>
+        </div>
+        <p class="component-desc">When clicked, the button transforms into a spinner or progress indicator.</p>
+      </div>
+
+      <div class="component-group">
+        <h3>5. Button Sizes</h3>
+        <div class="demo-area">
+          <button class="btn btn-primary btn-sm">Small</button>
+          <button class="btn btn-primary btn-md">Medium</button>
+          <button class="btn btn-primary btn-lg">Large</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signup section removed per user request -->
+
+    <!-- 2. CARDS SECTION -->
+    <section id="cards" class="component-section">
+      <h2 class="section-title">Cards</h2>
+      <div class="component-group">
+        <!-- <h3>Interactive Showcase — 5 Concept Cards</h3> -->
+        <div class="demo-area">
+          <!-- 1. Dimensional Fold Card -->
+          <div class="card card-fold" tabindex="0" aria-label="Dimensional Fold Card">
+            <div class="fold-panel fold-front">
+              <div class="card-header">Dimensional Fold</div>
+              <div class="card-body">
+                <p>Hover or click to unfold the layers and reveal hidden content.</p>
+              </div>
+            </div>
+            <div class="fold-panel fold-layer">
+              <div class="card-body">
+                <h4>Unfolded Detail</h4>
+                <p>Here is the hidden content revealed when the card unfolds. Great for portfolios.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Time-Lapse Card -->
+          <div class="card card-timelapse" aria-label="Time-Lapse Card">
+            <div class="card-header">Time-Lapse</div>
+            <div class="card-body">
+              <div class="timelapse-stage stage-0">Morning</div>
+              <div class="timelapse-stage stage-1">Noon</div>
+              <div class="timelapse-stage stage-2">Evening</div>
+              <div class="timelapse-stage stage-3">Night</div>
+            </div>
+          </div>
+
+          <!-- 3. Magnetic Field Card -->
+          <div class="card card-magnetic" aria-label="Magnetic Field Card">
+            <div class="card-header">Magnetic Field</div>
+            <div class="card-body">
+              <div class="magnetic-item">⚙️</div>
+              <div class="magnetic-item">✦</div>
+              <div class="magnetic-item">🖼️</div>
+              <p class="muted">Move your cursor near the card to see elements react.</p>
+            </div>
+          </div>
+
+          <!-- 4. Memory Fragment Card -->
+          <div class="card card-fragment" aria-label="Memory Fragment Card">
+            <div class="card-header">Memory Fragment</div>
+            <div class="card-body fragment-body">
+              <div class="fragment-grid">
+                <div class="frag" style="background-position: 0% 0%"></div>
+                <div class="frag" style="background-position: 50% 0%"></div>
+                <div class="frag" style="background-position: 100% 0%"></div>
+                <div class="frag" style="background-position: 0% 100%"></div>
+                <div class="frag" style="background-position: 50% 100%"></div>
+                <div class="frag" style="background-position: 100% 100%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5. Living Texture Card -->
+          <div class="card card-living" aria-label="Living Texture Card">
+            <div class="card-header">Living Texture</div>
+            <div class="card-body">
+              <p>Subtle, reactive texture that responds to cursor and scroll.</p>
+              <div class="living-canvas" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INPUT FIELDS SECTION (REPLACED) -->
+    <section id="inputs" class="component-section">
+      <h2 class="section-title">Input Fields</h2>
+      <div class="component-grid">
+        <div class="component-card input-card">
+          <h3>1. Morphing Shape Input</h3>
+          <div class="demo-area demo-vertical">
+            <div class="morph-input" tabindex="0" aria-label="Morphing Shape Input">
+              <input type="text" class="morph-field" placeholder="Name" data-type="name">
+            </div>
+            <div style="display:flex;flex-direction:column;gap:.5rem;">
+              <button class="btn btn-primary btn-sm" data-morph-type="name">Name</button>
+              <button class="btn btn-primary btn-sm" data-morph-type="email">Email</button>
+              <button class="btn btn-primary btn-sm" data-morph-type="password">Password</button>
+            </div>
+          </div>
+        </div>
+        <div class="component-card input-card">
+          <h3>2. Voice & Text Hybrid Input</h3>
+          <div class="demo-area demo-vertical">
+            <div class="voice-input">
+              <input type="text" class="voice-field" placeholder="Type or just talk...">
+              <div class="voice-wave" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+        <div class="component-card input-card">
+          <h3>3. Fluid Ink Input</h3>
+          <div class="demo-area demo-vertical">
+            <div class="fluid-input">
+              <input type="text" class="fluid-field" placeholder="Write something artistic...">
+              <div class="fluid-ripples" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+        <div class="component-card input-card">
+          <h3>4. Progressive Reveal Input</h3>
+          <div class="demo-area demo-vertical">
+            <label class="reveal-input">
+              <span class="reveal-icon">🔒</span>
+              <input type="text" class="reveal-field" placeholder="" aria-label="Progressive Reveal Input">
+              <span class="reveal-label">Enter secret</span>
+              <div class="reveal-progress"></div>
+            </label>
+          </div>
+        </div>
+        <div class="component-card input-card">
+          <h3>5. Smart Emotion Input</h3>
+          <div class="demo-area demo-vertical">
+            <div class="emotion-input">
+              <input type="text" class="emotion-field" placeholder="How are you feeling today?">
+              <div class="emotion-face" aria-hidden="true">🙂</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. LOADERS SECTION (REPLACED) -->
+    <section id="loaders" class="component-section">
+      <h2 class="section-title">Loaders</h2>
+
+      <div class="component-group">
+        <h3>1. Data Flow Loader</h3>
+        <div class="demo-area">
+          <div class="loader-dataflow" data-progress="0">
+            <div class="flow-track"></div>
+            <div class="flow-particles"></div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:.5rem;">
+            <button class="btn btn-primary btn-sm" id="startDataFlow">Start</button>
+            <button class="btn btn-outline-primary btn-sm" id="stopDataFlow">Stop</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3>2. Micro-Story Loader</h3>
+        <div class="demo-area">
+          <div class="loader-microstory" data-progress="0">
+            <div class="story-stage stage-prepare">Preparing...</div>
+            <div class="story-stage stage-launch">Launching...</div>
+            <div class="story-stage stage-fly">In flight...</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:.5rem;">
+            <button class="btn btn-primary btn-sm" id="runStory">Run Story</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3>3. Magnetic Particle Loader</h3>
+        <div class="demo-area">
+          <div class="loader-magnetic" data-progress="0">
+            <canvas class="magnetic-canvas" width="300" height="120" aria-hidden="true"></canvas>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:.5rem;">
+            <button class="btn btn-primary btn-sm" id="startMagnetic">Simulate</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3>4. Mood-Responsive Loader</h3>
+        <div class="demo-area">
+          <div class="loader-mood" data-mood="neutral">
+            <div class="mood-ring"></div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:.5rem;">
+            <button class="btn btn-primary btn-sm" data-mood="calm">Calm</button>
+            <button class="btn btn-primary btn-sm" data-mood="energetic">Energetic</button>
+            <button class="btn btn-primary btn-sm" data-mood="neutral">Neutral</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3>5. Dimensional Ripple Loader</h3>
+        <div class="demo-area">
+          <div class="loader-ripple3d">
+            <div class="ripple-scene"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MODALS SECTION (REPLACED) -->
+    <section id="modals" class="component-section">
+      <h2 class="section-title">Modals</h2>
+
+      <div class="component-group">
+        <h3>1. Dimensional Portal Modal</h3>
+        <div class="demo-area">
+          <button class="btn btn-primary" onclick="openModal('portalModal')">Open Portal Modal</button>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3>2. Conversation Modal</h3>
+        <div class="demo-area">
+          <button class="btn btn-primary" onclick="openModal('conversationModal')">Open Conversation</button>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3>3. Split-Reality Modal</h3>
+        <div class="demo-area">
+          <button class="btn btn-primary" onclick="openModal('splitModal')">Open Split Modal</button>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3>4. Focus Spotlight Modal</h3>
+        <div class="demo-area">
+          <button class="btn btn-primary" onclick="openModal('spotlightModal', event)">Open Spotlight</button>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3>5. Progressive Layer Modal</h3>
+        <div class="demo-area">
+          <button class="btn btn-primary" onclick="openModal('layerModal1')">Open Layer 1</button>
+          <button class="btn btn-primary" onclick="openModal('layerModal2')">Open Layer 2</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ALERTS SECTION (REPLACED) -->
+    <section id="alerts" class="component-section">
+      <h2 class="section-title">Alerts</h2>
+
+      <div class="component-group">
+        <h3>1. Pulse Alert</h3>
+        <div class="demo-area">
+          <button class="btn btn-primary" id="triggerPulse">Trigger Pulse</button>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3>2. Contextual Aura Alert</h3>
+        <div class="demo-area">
+          <button class="btn btn-success" data-aura="success">Success Aura</button>
+          <button class="btn btn-info" data-aura="info">Info Aura</button>
+          <button class="btn btn-danger" data-aura="error">Error Aura</button>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3>3. Timeline Alert</h3>
+        <div class="demo-area">
+          <button class="btn btn-primary" id="triggerTimeline">Show Timeline</button>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3>4. Spatial Drop Alert</h3>
+        <div class="demo-area">
+          <button class="btn btn-warning" id="triggerDrop">Drop Alert</button>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3>5. Ambient Whisper Alert</h3>
+        <div class="demo-area">
+          <button class="btn btn-secondary" id="triggerWhisper">Trigger Whisper</button>
+        </div>
+      </div>
+
+      <!-- alert demo container -->
+      <div id="alertsDemoContainer" aria-live="polite"></div>
+    </section>
+
+    <!-- 7. TOOLTIPS SECTION (REPLACED) -->
+    <section id="tooltips" class="component-section">
+      <h2 class="section-title">Tooltips</h2>
+
+      <div class="component-group">
+        <h3>1. Magnetic Tooltip</h3>
+        <div class="demo-area">
+          <button class="btn btn-primary tt-magnetic" data-tt="Magnetic tooltip">Hover me</button>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3>2. Cinematic Spotlight Tooltip</h3>
+        <div class="demo-area">
+          <button class="btn btn-secondary tt-spotlight" data-tt="Spotlight tooltip">Hover spotlight</button>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3>3. Voice Bubble Tooltip</h3>
+        <div class="demo-area">
+          <button class="btn btn-success tt-voice" data-tt="Voice bubble tooltip">Hover bubble</button>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3>4. Context Morph Tooltip</h3>
+        <div class="demo-area">
+          <button class="btn btn-info tt-morph" data-tt-mode="info">Hover morph (info)</button>
+          <button class="btn btn-info tt-morph" data-tt-mode="error">Hover morph (error)</button>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3>5. 3D Perspective Tooltip</h3>
+        <div class="demo-area">
+          <button class="btn btn-warning tt-3d" data-tt="3D tooltip">Hover 3D</button>
+        </div>
+      </div>
+
+      <!-- tooltip root -->
+      <div id="tooltipRoot" aria-hidden="true"></div>
+    </section>
+
+    <!-- 8. TOGGLES SECTION -->
+    <section id="toggles" class="component-section">
+      <h2 class="section-title">Toggles & Switches</h2>
+
+      <div class="component-group">
+        <h3>1. Liquid Flow Switch</h3>
+        <div class="demo-area">
+          <label class="toggle toggle-liquid" aria-label="Liquid Flow Switch">
+            <input type="checkbox" class="liquid-input">
+            <span class="toggle-slider liquid-slider">
+              <span class="liquid-glow" aria-hidden="true"></span>
+              <span class="liquid-fill" aria-hidden="true"></span>
+            </span>
+            <span class="toggle-label">Liquid Pipe</span>
+          </label>
+        </div>
+        <p class="component-desc">OFF → empty glass tube. ON → glowing liquid flows and fills; smooth drain ripple when turned off.</p>
+      </div>
+
+      <div class="component-group">
+        <h3>2. Gravity Flip Toggle</h3>
+        <div class="demo-area">
+          <label class="toggle toggle-gravity" aria-label="Gravity Flip Toggle">
+            <input type="checkbox" class="gravity-input">
+            <span class="toggle-slider gravity-slider">
+              <span class="gravity-lever" aria-hidden="true"></span>
+            </span>
+            <span class="toggle-label">Gravity Lever</span>
+          </label>
+        </div>
+        <p class="component-desc">A lever that flips with realistic gravity and bounce when toggled.</p>
+      </div>
+
+      <div class="component-group">
+        <h3>3. Light Portal Toggle</h3>
+        <div class="demo-area">
+          <label class="toggle toggle-portal" aria-label="Light Portal Toggle">
+            <input type="checkbox" class="portal-input">
+            <span class="toggle-slider portal-slider">
+              <span class="portal-core" aria-hidden="true"></span>
+              <div class="portal-particles" aria-hidden="true"></div>
+            </span>
+            <span class="toggle-label">Light Portal</span>
+          </label>
+        </div>
+        <p class="component-desc">OFF → dark core. ON → ring expands with glow and subtle particles — power up effect.</p>
+      </div>
+
+      <div class="component-group">
+        <h3>4. Mood Switch</h3>
+        <div class="demo-area">
+          <label class="toggle toggle-mood" aria-label="Mood Switch">
+            <input type="checkbox" class="mood-input">
+            <span class="toggle-slider mood-slider">
+              <span class="mood-emoji" aria-hidden="true">🙂</span>
+            </span>
+            <span class="toggle-label">Change Mood</span>
+          </label>
+        </div>
+        <p class="component-desc">Toggles ambiance: UI tone and ambient color shift when switched.</p>
+      </div>
+
+      <div class="component-group">
+        <h3>5. Morphing Creature Switch</h3>
+        <div class="demo-area">
+          <label class="toggle toggle-creature" aria-label="Morphing Creature Switch">
+            <input type="checkbox" class="creature-input">
+            <span class="toggle-slider creature-slider">
+              <span class="creature-face" aria-hidden="true">💤</span>
+            </span>
+            <span class="toggle-label">Morph Creature</span>
+          </label>
+        </div>
+        <p class="component-desc">OFF → sleeping shape. ON → wakes, opens eyes and moves slightly when idle.</p>
+      </div>
+    </section>
+
+    <!-- 9. PROGRESS BARS SECTION -->
+    <section id="progress" class="component-section">
+      <h2 class="section-title">Progress Bars</h2>
+      <div class="component-group">
+        <h3>1. Segmented Milestone Bar</h3>
+        <div class="demo-area">
+          <div class="progress-segmented" data-progress="25" aria-label="Segmented milestone progress">
+            <div class="segments">
+              <div class="segment" data-value="25"></div>
+              <div class="segment" data-value="50"></div>
+              <div class="segment" data-value="75"></div>
+              <div class="segment" data-value="100"></div>
+            </div>
+          </div>
+          <button class="btn btn-primary btn-sm" data-segment-action="advance">Advance</button>
+        </div>
+        <p class="component-desc">Clear segments that fill exactly at milestone percentages. Segments pulse when completed.</p>
+      </div>
+
+      <div class="component-group">
+        <h3>2. Numeric Wave Bar</h3>
+        <div class="demo-area">
+          <div class="progress-wave" data-progress="60" aria-label="Numeric wave progress">
+            <div class="wave-wrap">
+              <div class="wave-fill" style="height:60%"></div>
+            </div>
+            <div class="wave-number" aria-live="polite">60%</div>
+          </div>
+          <button class="btn btn-primary btn-sm" data-wave-action="advance">Fill</button>
+        </div>
+        <p class="component-desc">A liquid wave whose height matches the percentage while showing the numeric value on top.</p>
+      </div>
+
+      <div class="component-group">
+        <h3>3. Stepper Progress Bar</h3>
+        <div class="demo-area">
+          <div class="progress-stepper" data-progress="35" aria-label="Stepper progress">
+            <div class="steps" role="list">
+              <button class="step" role="listitem" data-step="1" aria-label="Step 1: Start"><div class="step-label">Start</div></button>
+              <button class="step" role="listitem" data-step="2" aria-label="Step 2: Profile"><div class="step-label">Profile</div></button>
+              <button class="step" role="listitem" data-step="3" aria-label="Step 3: Verify"><div class="step-label">Verify</div></button>
+              <button class="step" role="listitem" data-step="4" aria-label="Step 4: Finish"><div class="step-label">Finish</div></button>
+            </div>
+            <div class="step-fill" aria-hidden="true"><div class="fill-inner"></div></div>
+          </div>
+          <button class="btn btn-primary btn-sm" data-stepper-action="next">Next</button>
+        </div>
+        <p class="component-desc">Steps fill progressively; each step is interactive. Partial progress shows a partial fill of the next step.</p>
+      </div>
+
+      <div class="component-group">
+        <h3>4. Clockwise Radial Bar</h3>
+        <div class="demo-area">
+          <div class="progress-radial" data-progress="12" aria-label="Radial progress">
+            <svg class="radial-svg" viewBox="0 0 100 100" role="img" aria-hidden="true">
+              <defs>
+                <linearGradient id="gradRadial" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#667eea" />
+                  <stop offset="50%" stop-color="#7c3aed" />
+                  <stop offset="100%" stop-color="#ef476f" />
+                </linearGradient>
+              </defs>
+              <circle class="radial-bg" cx="50" cy="50" r="40" stroke-width="12" fill="none"></circle>
+              <circle class="radial-fg" cx="50" cy="50" r="40" stroke-width="12" fill="none" stroke-linecap="round" stroke="url(#gradRadial)"></circle>
+            </svg>
+            <div class="radial-label">12%</div>
+          </div>
+          <button class="btn btn-primary btn-sm" data-radial-action="tick">Tick</button>
+        </div>
+        <p class="component-desc">A circular progress where 0–100% maps to 0–360°; the arc animates clockwise and shows a numeric label.</p>
+      </div>
+
+      <div class="component-group">
+        <h3>5. Icon-Filled Progress Bar</h3>
+        <div class="demo-area">
+          <div class="progress-icons" data-progress="37" aria-label="Icon filled progress">
+            <div class="icons">
+              <!-- 10 icons as example -->
+              <span class="icon">★<i class="icon-fill"></i></span>
+              <span class="icon">★<i class="icon-fill"></i></span>
+              <span class="icon">★<i class="icon-fill"></i></span>
+              <span class="icon">★<i class="icon-fill"></i></span>
+              <span class="icon">★<i class="icon-fill"></i></span>
+              <span class="icon">★<i class="icon-fill"></i></span>
+              <span class="icon">★<i class="icon-fill"></i></span>
+              <span class="icon">★<i class="icon-fill"></i></span>
+              <span class="icon">★<i class="icon-fill"></i></span>
+              <span class="icon">★<i class="icon-fill"></i></span>
+            </div>
+          </div>
+          <button class="btn btn-primary btn-sm" data-icons-action="add">Add</button>
+        </div>
+        <p class="component-desc">A row of icons where each icon fills in proportionally to total progress; partial fills show fractional completion.</p>
+      </div>
+    </section>
+
+    <!-- 10. DROPDOWNS SECTION -->
+    <section id="dropdowns" class="component-section">
+      <h2 class="section-title">Dropdowns</h2>
+      <div class="component-group">
+        <h3>1. Fluid Morph Dropdown</h3>
+        <div class="demo-area">
+          <div class="dropdown-fluid">
+            <button class="btn btn-primary dd-toggle" aria-expanded="false">Open Fluid ▼</button>
+            <div class="dd-panel dd-fluid" role="menu" aria-hidden="true">
+              <a href="#" class="dd-item">Profile</a>
+              <a href="#" class="dd-item">Settings</a>
+              <a href="#" class="dd-item">Sign out</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3>2. Floating Context Dropdown</h3>
+        <div class="demo-area">
+          <div class="dropdown-float">
+            <button class="btn btn-secondary dd-toggle" aria-expanded="false">Open Floating ▼</button>
+            <div class="dd-panel dd-floating" role="menu" aria-hidden="true">
+              <a href="#" class="dd-item">Action A</a>
+              <a href="#" class="dd-item">Action B</a>
+              <a href="#" class="dd-item">Action C</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3>3. Icon Trail Dropdown</h3>
+        <div class="demo-area">
+          <div class="dropdown-icons">
+            <button class="btn btn-info dd-toggle" aria-expanded="false">Open Icons ▼</button>
+            <div class="dd-panel dd-icons" role="menu" aria-hidden="true">
+              <a href="#" class="dd-item"><span class="item-icon">📁</span>Files</a>
+              <a href="#" class="dd-item"><span class="item-icon">⭐</span>Favorites</a>
+              <a href="#" class="dd-item"><span class="item-icon">⚙️</span>Preferences</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3>4. Layered Stack Dropdown</h3>
+        <div class="demo-area">
+          <div class="dropdown-stack">
+            <button class="btn btn-warning dd-toggle" aria-expanded="false">Open Stack ▼</button>
+            <div class="dd-panel dd-stack" role="menu" aria-hidden="true">
+              <a href="#" class="dd-item">Card 1</a>
+              <a href="#" class="dd-item">Card 2</a>
+              <a href="#" class="dd-item">Card 3</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3>5. Progressive Reveal Dropdown</h3>
+        <div class="demo-area">
+          <div class="dropdown-reveal">
+            <button class="btn btn-outline-primary dd-toggle" aria-expanded="false">Open Reveal ▼</button>
+            <div class="dd-panel dd-reveal" role="menu" aria-hidden="true">
+              <a href="#" class="dd-item">Step 1</a>
+              <a href="#" class="dd-item">Step 2</a>
+              <a href="#" class="dd-item">Step 3</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. TABS SECTION -->
+    <section id="tabs" class="component-section">
+      <h2 class="section-title">Tabs</h2>
+
+      <div class="component-grid">
+        <div class="component-card">
+          <h3>1. Sliding Ink Tab</h3>
+          <div class="demo-area">
+            <div class="tabs tabs-ink" aria-label="Sliding ink tabs">
+              <div class="tab-nav ink-nav" role="tablist">
+                <button class="tab-btn active" data-tab="ink1" role="tab" aria-selected="true">Overview</button>
+                <button class="tab-btn" data-tab="ink2" role="tab" aria-selected="false">Features</button>
+                <button class="tab-btn" data-tab="ink3" role="tab" aria-selected="false">Integrations</button>
+                <span class="ink-bar" aria-hidden="true"></span>
+              </div>
+              <div class="tab-content">
+                <div class="tab-pane active" id="ink1">A compact overview with a sliding ink indicator that follows the active tab.</div>
+                <div class="tab-pane" id="ink2">Features displayed with a playful ink underline that animates on change.</div>
+                <div class="tab-pane" id="ink3">Integrations content — the ink slides smoothly between items.</div>
+              </div>
+            </div>
+          </div>
+          <p class="component-desc">A compact overview with a sliding ink indicator that follows the active tab.</p>
+        </div>
+
+        <div class="component-card">
+          <h3>2. 3D Perspective Tab</h3>
+          <div class="demo-area">
+            <div class="tabs tabs-3d" aria-label="3D perspective tabs">
+              <div class="tab-nav tab-nav-3d" role="tablist">
+                <button class="tab-btn active" data-tab="p3d1" role="tab" aria-selected="true">Canvas</button>
+                <button class="tab-btn" data-tab="p3d2" role="tab" aria-selected="false">Gallery</button>
+                <button class="tab-btn" data-tab="p3d3" role="tab" aria-selected="false">Settings</button>
+              </div>
+              <div class="tab-content">
+                <div class="tab-pane active" id="p3d1">A tab panel that flips into view with a subtle 3D rotation.</div>
+                <div class="tab-pane" id="p3d2">Gallery content. Panels rotate on activation using perspective transforms.</div>
+                <div class="tab-pane" id="p3d3">Settings content with layered depth.</div>
+              </div>
+            </div>
+          </div>
+          <p class="component-desc">A tab panel that flips into view with a subtle 3D rotation.</p>
+        </div>
+
+        <div class="component-card">
+          <h3>3. Icon Morph Tab</h3>
+          <div class="demo-area">
+            <div class="tabs tabs-iconmorph" aria-label="Icon morph tabs">
+              <div class="tab-nav icon-nav" role="tablist">
+                <button class="tab-btn active" data-tab="ic1" role="tab" aria-selected="true"><span class="icon-morph">🏠</span> Home</button>
+                <button class="tab-btn" data-tab="ic2" role="tab" aria-selected="false"><span class="icon-morph">📊</span> Analytics</button>
+                <button class="tab-btn" data-tab="ic3" role="tab" aria-selected="false"><span class="icon-morph">⚙️</span> Tools</button>
+              </div>
+              <div class="tab-content">
+                <div class="tab-pane active" id="ic1">Home content — icons gently morph and scale to indicate selection.</div>
+                <div class="tab-pane" id="ic2">Analytics with metric cards and animated micro-interactions.</div>
+                <div class="tab-pane" id="ic3">Tools and utilities — icon transitions provide feedback.</div>
+              </div>
+            </div>
+          </div>
+          <p class="component-desc">Home content — icons gently morph and scale to indicate selection.</p>
+        </div>
+
+        <div class="component-card">
+          <h3>4. Progressive Reveal Tab</h3>
+          <div class="demo-area">
+            <div class="tabs tabs-reveal" aria-label="Progressive reveal tabs">
+              <div class="tab-nav reveal-nav" role="tablist">
+                <button class="tab-btn active" data-tab="rv1" role="tab" aria-selected="true">Step 1</button>
+                <button class="tab-btn" data-tab="rv2" role="tab" aria-selected="false">Step 2</button>
+                <button class="tab-btn" data-tab="rv3" role="tab" aria-selected="false">Step 3</button>
+              </div>
+              <div class="tab-content">
+                <div class="tab-pane active" id="rv1">Start here. When you move to the next step the content reveals in a staged animation.</div>
+                <div class="tab-pane" id="rv2">Details appear progressively with staggered child fades.</div>
+                <div class="tab-pane" id="rv3">Final step with a summary and call-to-action.</div>
+              </div>
+            </div>
+          </div>
+          <p class="component-desc">Start here. When you move to the next step the content reveals in a staged animation.</p>
+        </div>
+
+        <div class="component-card">
+          <h3>5. Hover Peek Tabs</h3>
+          <div class="demo-area">
+            <div class="tabs tabs-hoverpeek" aria-label="Hover peek tabs">
+              <div class="tab-nav peek-nav" role="tablist">
+                <button class="tab-btn" data-tab="hp1" role="tab" aria-selected="false">Profile<span class="peek-preview">Quick profile preview</span></button>
+                <button class="tab-btn active" data-tab="hp2" role="tab" aria-selected="true">Messages<span class="peek-preview">Recent messages</span></button>
+                <button class="tab-btn" data-tab="hp3" role="tab" aria-selected="false">Notifications<span class="peek-preview">Latest alerts</span></button>
+              </div>
+              <div class="tab-content">
+                <div class="tab-pane" id="hp1">Profile content with details.</div>
+                <div class="tab-pane active" id="hp2">Messages content with list previews. Hover a tab to peek its preview.</div>
+                <div class="tab-pane" id="hp3">Notifications content showing recent alerts.</div>
+              </div>
+            </div>
+          </div>
+          <p class="component-desc">Messages content with list previews. Hover a tab to peek its preview.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. ACCORDIONS SECTION (REPLACED BY 5 CONCEPTS) -->
+    <section id="accordions" class="component-section">
+      <h2 class="section-title">Accordions</h2>
+
+      <div class="component-group">
+        <h3>1. Layered Depth Accordion</h3>
+        <div class="demo-area demo-vertical">
+          <div class="accordion layered-acc" role="tablist" aria-label="Layered depth accordion">
+            <div class="accordion-item" data-index="0">
+              <button class="accordion-header" aria-expanded="false" aria-controls="layered-panel-0" id="layered-btn-0">
+                <span>Overview</span>
+                <span class="accordion-icon">▸</span>
+              </button>
+              <div class="accordion-content" id="layered-panel-0" role="region" aria-labelledby="layered-btn-0">
+                <p>Collapsed sheets stack tightly. Open to bring this panel forward with depth and shadow.</p>
+              </div>
+            </div>
+            <div class="accordion-item" data-index="1">
+              <button class="accordion-header" aria-expanded="false" aria-controls="layered-panel-1" id="layered-btn-1">
+                <span>Details</span>
+                <span class="accordion-icon">▸</span>
+              </button>
+              <div class="accordion-content" id="layered-panel-1" role="region" aria-labelledby="layered-btn-1">
+                <p>Click to push this item forward; other panels subtly recede into the stack.</p>
+              </div>
+            </div>
+            <div class="accordion-item" data-index="2">
+              <button class="accordion-header" aria-expanded="false" aria-controls="layered-panel-2" id="layered-btn-2">
+                <span>More</span>
+                <span class="accordion-icon">▸</span>
+              </button>
+              <div class="accordion-content" id="layered-panel-2" role="region" aria-labelledby="layered-btn-2">
+                <p>Use this layout to emphasize hierarchy and make sections feel tactile.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3>2. Magnetic Flow Accordion</h3>
+        <div class="demo-area demo-vertical">
+          <div class="accordion magnetic-acc" role="tablist" aria-label="Magnetic flow accordion">
+            <div class="accordion-item" data-index="0">
+              <button class="accordion-header" aria-expanded="false" aria-controls="mag-panel-0" id="mag-btn-0">
+                <span>Project</span>
+                <span class="accordion-icon">+</span>
+              </button>
+              <div class="accordion-content" id="mag-panel-0" role="region" aria-labelledby="mag-btn-0">
+                <p>Opening makes other panels slide away with a natural easing, simulating magnetic repulsion.</p>
+              </div>
+            </div>
+            <div class="accordion-item" data-index="1">
+              <button class="accordion-header" aria-expanded="false" aria-controls="mag-panel-1" id="mag-btn-1">
+                <span>Timeline</span>
+                <span class="accordion-icon">+</span>
+              </button>
+              <div class="accordion-content" id="mag-panel-1" role="region" aria-labelledby="mag-btn-1">
+                <p>Great for dashboards where panels need to rearrange fluidly around the focused content.</p>
+              </div>
+            </div>
+            <div class="accordion-item" data-index="2">
+              <button class="accordion-header" aria-expanded="false" aria-controls="mag-panel-2" id="mag-btn-2">
+                <span>Analytics</span>
+                <span class="accordion-icon">+</span>
+              </button>
+              <div class="accordion-content" id="mag-panel-2" role="region" aria-labelledby="mag-btn-2">
+                <p>Panels translate and fade, giving a fluid sense of space when focus changes.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3>3. Narrative Accordion</h3>
+        <div class="demo-area demo-vertical">
+          <div class="accordion narrative-acc" role="tablist" aria-label="Narrative accordion">
+            <div class="accordion-item" data-index="0">
+              <button class="accordion-header" aria-expanded="false" aria-controls="nar-panel-0" id="nar-btn-0">
+                <span>Intro</span>
+                <span class="accordion-icon">›</span>
+              </button>
+              <div class="accordion-content" id="nar-panel-0" role="region" aria-labelledby="nar-btn-0">
+                <p>This step introduces the story. When closed it will lightly nudge the next section as a prompt.</p>
+                <button class="btn btn-primary btn-sm narrative-next" data-next="1">Next →</button>
+              </div>
+            </div>
+            <div class="accordion-item" data-index="1">
+              <button class="accordion-header" aria-expanded="false" aria-controls="nar-panel-1" id="nar-btn-1">
+                <span>Development</span>
+                <span class="accordion-icon">›</span>
+              </button>
+              <div class="accordion-content" id="nar-panel-1" role="region" aria-labelledby="nar-btn-1">
+                <p>Build-up with highlights; closing triggers a subtle hint to open the following item.</p>
+                <button class="btn btn-primary btn-sm narrative-next" data-next="2">Next →</button>
+              </div>
+            </div>
+            <div class="accordion-item" data-index="2">
+              <button class="accordion-header" aria-expanded="false" aria-controls="nar-panel-2" id="nar-btn-2">
+                <span>Conclusion</span>
+                <span class="accordion-icon">›</span>
+              </button>
+              <div class="accordion-content" id="nar-panel-2" role="region" aria-labelledby="nar-btn-2">
+                <p>Final notes and CTA. Narrative flow encourages sequential exploration.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3>4. Split-View Accordion</h3>
+        <div class="demo-area">
+          <div class="split-acc" aria-label="Split view accordion">
+            <div class="split-left">
+              <ul class="split-list" role="tablist">
+                <li><button class="split-item" data-target="split-panel-0" role="tab" aria-selected="true">Account</button></li>
+                <li><button class="split-item" data-target="split-panel-1" role="tab" aria-selected="false">Billing</button></li>
+                <li><button class="split-item" data-target="split-panel-2" role="tab" aria-selected="false">Security</button></li>
+              </ul>
+            </div>
+            <div class="split-right">
+              <div class="split-panel active" id="split-panel-0">Account settings content appears here in the right pane.</div>
+              <div class="split-panel" id="split-panel-1">Billing details and invoices.</div>
+              <div class="split-panel" id="split-panel-2">Security preferences and two-factor settings.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3>5. Interactive Content Accordion</h3>
+        <div class="demo-area demo-vertical">
+          <div class="accordion interactive-acc" role="tablist" aria-label="Interactive content accordion">
+            <div class="accordion-item" data-index="0">
+              <button class="accordion-header" aria-expanded="false" aria-controls="int-panel-0" id="int-btn-0">
+                <span>Mini Dashboard</span>
+                <span class="accordion-icon">⊟</span>
+              </button>
+              <div class="accordion-content" id="int-panel-0" role="region" aria-labelledby="int-btn-0">
+                <div class="mini-dashboard">
+                  <div class="stat">Users: <strong>124</strong></div>
+                  <label class="input-group">Notify
+                    <input type="checkbox" class="input">
+                  </label>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item" data-index="1">
+              <button class="accordion-header" aria-expanded="false" aria-controls="int-panel-1" id="int-btn-1">
+                <span>Media Player</span>
+                <span class="accordion-icon">⊟</span>
+              </button>
+              <div class="accordion-content" id="int-panel-1" role="region" aria-labelledby="int-btn-1">
+                <div class="mini-player">
+                  <button class="btn btn-outline-primary btn-sm">Play</button>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item" data-index="2">
+              <button class="accordion-header" aria-expanded="false" aria-controls="int-panel-2" id="int-btn-2">
+                <span>Form</span>
+                <span class="accordion-icon">⊟</span>
+              </button>
+              <div class="accordion-content" id="int-panel-2" role="region" aria-labelledby="int-btn-2">
+                <div class="mini-form">
+                  <input class="input" placeholder="Quick note">
+                  <button class="btn btn-primary btn-sm">Save</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modals -->
+  <!-- Dimensional Portal Modal -->
+  <div class="modal portal" id="portalModal" data-mtype="portal">
+    <div class="portal-overlay"></div>
+    <div class="modal-content modal-portal">
+      <span class="modal-close" onclick="closeModal('portalModal')">&times;</span>
+      <h3>Dimensional Portal</h3>
+      <p>The space folds and a portal reveals this content.</p>
+      <button class="btn btn-primary" onclick="closeModal('portalModal')">Close</button>
+    </div>
+  </div>
+
+  <!-- Conversation Modal -->
+  <div class="modal conversation" id="conversationModal" data-mtype="conversation">
+    <div class="modal-content modal-conversation">
+      <span class="modal-close" onclick="closeModal('conversationModal')">&times;</span>
+      <h3>Assistant</h3>
+      <div class="conversation-messages" aria-live="polite"></div>
+      <div style="margin-top:1rem; display:flex; gap:1rem;"><button class="btn btn-primary" onclick="closeModal('conversationModal')">Close</button></div>
+    </div>
+  </div>
+
+  <!-- Split-Reality Modal -->
+  <div class="modal split" id="splitModal" data-mtype="split">
+    <div class="modal-content modal-split">
+      <div class="split-left">
+        <h4>Current Content</h4>
+        <p>Left side shows your current screen (dimmed).</p>
+      </div>
+      <div class="split-right">
+        <span class="modal-close" onclick="closeModal('splitModal')">&times;</span>
+        <h3>Alternate Reality</h3>
+        <p>This is the modal content in the alternate dimension.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Focus Spotlight Modal -->
+  <div class="modal spotlight" id="spotlightModal" data-mtype="spotlight">
+    <div class="spot-overlay"></div>
+    <div class="modal-content modal-spotlight">
+      <span class="modal-close" onclick="closeModal('spotlightModal')">&times;</span>
+      <h3>Spotlight Focus</h3>
+      <p>A soft spotlight isolates the modal area.</p>
+    </div>
+  </div>
+
+  <!-- Progressive Layer Modals -->
+  <div class="modal progressive" id="layerModal1" data-mtype="progressive">
+    <div class="modal-content modal-layer">
+      <span class="modal-close" onclick="closeModal('layerModal1')">&times;</span>
+      <h3>Layer 1</h3>
+      <p>This is the first layer. Open another to stack.</p>
+      <button class="btn btn-primary" onclick="openModal('layerModal2')">Open Layer 2</button>
+    </div>
+  </div>
+
+  <div class="modal progressive" id="layerModal2" data-mtype="progressive">
+    <div class="modal-content modal-layer">
+      <span class="modal-close" onclick="closeModal('layerModal2')">&times;</span>
+      <h3>Layer 2</h3>
+      <p>This is the second layer stacked over the first.</p>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toastContainer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
